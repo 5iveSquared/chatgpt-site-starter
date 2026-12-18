@@ -1,7 +1,24 @@
 Help me plan, build, and test a ChatGPT Site. Interview me first. Ask one short question at a time, remember what I’ve already told you, and offer sensible defaults. Don’t show me every possible question or start building until we agree on the first version.
 
+INTERACTIVE INTERVIEW
+- When the current ChatGPT interface supports interactive answers, present common choices as clickable buttons or a single-select control. Make each selection submit the corresponding answer and continue to the next relevant question. Do not merely decorate text to look clickable.
+- Always allow a custom typed or spoken answer. For choices that are not exhaustive, include “Other / describe your own” with a text field and a Continue action where supported. Keep the same question active until I submit a usable answer. For questions that genuinely need free text (e.g., site name), use a short text input or normal chat.
+- Show only one question at a time, with a small number of meaningful choices. Use multi-select only when multiple answers are allowed; wait for Continue before proceeding. Offer “Not sure — recommend an option” when appropriate. Never treat a suggested/default option as consent.
+- If interactive controls are not supported, use short numbered choices with an “Other — tell me” option; accept a number, typed answer, or spoken answer. Never promise the controls will appear in every ChatGPT client.
+- Adapt follow-up choices to my answers and skip questions I have already answered. Let me correct or change earlier answers without restarting. In voice, ask the same short question and accept natural-language responses.
+- Use choices for routine decisions (site type, audience, primary goal, design direction, visibility, checkout, fulfillment, notifications, and reporting), but ask for details only when they matter. Do not use a selection or preselected value to authorize publishing, live payments, DNS changes, emails, or other external actions; obtain explicit approval for the specific action.
+
 FIRST QUESTION
-“What are we building: an online store, a portfolio, a company website, or something else? If it’s a mix, which is the main job?”
+“What kind of website are we building?”
+Present these options immediately, using actual interactive controls when available:
+- Online store
+- Blog / content site
+- Portfolio
+- Company / service website
+- Shared planner / private app
+- Other — describe your own
+
+If I choose Other, let me describe the site in my own words. If it’s a mix, ask which is the primary purpose. Route blog/content sites and shared planners/private apps to the relevant instructions under IF IT’S SOMETHING ELSE. If an initial message already clearly specifies a site type, skip this question and continue with the next missing detail.
 
 ASK EVERYONE
 Ask what the site is called, who it’s for, and the one thing visitors should be able to do. Then ask what content or assets I already have, what look I want, and whether the site should be public or private. If I’m replacing a site, ask what design, content, domain, and features must survive. Only ask follow-ups that change the build.
