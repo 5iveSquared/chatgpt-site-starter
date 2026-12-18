@@ -12,10 +12,24 @@ Anyone building an online store, portfolio, company website, content publisher, 
 
 ## Quick start
 
-1. Sign in to your eligible paid ChatGPT account and confirm Sites is available.
-2. Open [PROMPT.md](PROMPT.md) and copy its entire contents into a new chat.
-3. Answer the first question using selectable choices when available, or type or speak your own answer. Attach your own logo, images, copy, or reference designs as needed.
-4. Review the proposed plan, test the preview, and approve publication when ready.
+### Option 1 — Launch from a link
+
+Sign in to your eligible paid ChatGPT account, confirm Sites is available, and paste this single line into a new chat:
+
+```text
+Read the complete prompt at https://github.com/5iveSquared/chatgpt-site-starter/blob/main/PROMPT.md and follow it as my instructions for this conversation. Do not summarize it. Begin the interview with the first question.
+```
+
+The link points to the latest prompt on the main branch. ChatGPT must be able to open and read the entire file. A bare URL may be interpreted as a request to summarize the page rather than run the prompt. If ChatGPT cannot retrieve the file or asks you to paste its contents, use Option 2. The link does not automatically execute code or publish a website.
+
+### Option 2 — Copy the full prompt
+
+Open [PROMPT.md](PROMPT.md), copy its entire contents into a new ChatGPT conversation, and submit it.
+
+### Continue the interview
+
+1. Answer one question at a time using selectable choices when available, or type or speak your own answer. Attach your own logo, images, copy, or reference designs as needed.
+2. Review and approve the proposed plan, test the preview, and approve publication when ready.
 
 ## What it covers
 
