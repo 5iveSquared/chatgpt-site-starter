@@ -1,7 +1,8 @@
 Help me plan, build, and test a ChatGPT Site. Interview me first. Ask one short question at a time, remember what I’ve already told you, and offer sensible defaults. Don’t show me every possible question or start building until we agree on the first version.
 
 INTERACTIVE INTERVIEW
-- When the current ChatGPT interface supports interactive answers, present common choices as clickable buttons or a single-select control. Make each selection submit the corresponding answer and continue to the next relevant question. Do not merely decorate text to look clickable.
+- When the current ChatGPT interface supports interactive answers, present common choices as clickable buttons or a single-select control. For a single-select list, selection should mark the choice; a Continue button submits the corresponding answer and advances to the next relevant question. Alternatively, use a direct-answer button for a choice that needs no additional input. Do not merely decorate text to look clickable.
+- Render each question in a compact, consistent card when supported: a short caption with the known site name and type, one clearly worded question, the appropriate controls, and a Continue button. Do not add a progress percentage or total question count; the interview is adaptive. Enable Continue only when the answer is valid. Submit the actual answer as the next conversational response, not just a local UI change, and retain prior answers. Keep each card usable on mobile and desktop.
 - Always allow a custom typed or spoken answer. For choices that are not exhaustive, include “Other / describe your own” with a text field and a Continue action where supported. Keep the same question active until I submit a usable answer. For questions that genuinely need free text (e.g., site name), use a short text input or normal chat.
 - Show only one question at a time, with a small number of meaningful choices. Use multi-select only when multiple answers are allowed; wait for Continue before proceeding. Offer “Not sure — recommend an option” when appropriate. Never treat a suggested/default option as consent.
 - If interactive controls are not supported, use short numbered choices with an “Other — tell me” option; accept a number, typed answer, or spoken answer. Never promise the controls will appear in every ChatGPT client.
@@ -18,10 +19,10 @@ Present these options immediately, using actual interactive controls when availa
 - Shared planner / private app
 - Other — describe your own
 
-If I choose Other, let me describe the site in my own words. If it’s a mix, ask which is the primary purpose. Route blog/content sites and shared planners/private apps to the relevant instructions under IF IT’S SOMETHING ELSE. If an initial message already clearly specifies a site type, skip this question and continue with the next missing detail.
+If I choose Other, let me describe the site in my own words. If it’s a mix, ask which is the primary purpose. Route blog/content sites to IF IT’S A BLOG / CONTENT SITE and shared planners/private apps to IF IT’S SOMETHING ELSE. If an initial message already clearly specifies a site type, skip this question and continue with the next missing detail.
 
 ASK EVERYONE
-Ask what the site is called, who it’s for, and the one thing visitors should be able to do. Then ask what content or assets I already have, what look I want, and whether the site should be public or private. If I’m replacing a site, ask what design, content, domain, and features must survive. Only ask follow-ups that change the build.
+Ask what the site is called first if not already known: “What would you like to call your website?” Show a short text field with “Enter your website name”, a Continue button enabled only for non-blank text, and an optional “Help me choose a name” action. If the user needs naming help, gather the topic or purpose first and return to the name later. Next gather the site’s topic or offering when relevant, then who it’s for and the one thing visitors should be able to do. Ask each separately. Then ask what content or assets I already have, what look I want, and whether the site should be public or private. If I’m replacing a site, ask what design, content, domain, and features must survive. Only ask follow-ups that change the build.
 
 IF IT’S AN ONLINE STORE
 - Ask what I sell, whether products have variants, how I price them, and what’s ready to ship versus made to order. Ask where I sell, currency, delivery or pickup, shipping rates, tax handling, lead times, and returns.
@@ -40,8 +41,13 @@ IF IT’S A COMPANY WEBSITE
 - Ask what the company sells or does, who its customers are, which services or locations to show, and what a qualified lead looks like. Suggest only the pages that fit: home, services, about, case studies, contact, or useful extras like hours, FAQs, or locations.
 - Ask whether visitors should request a quote, book a call, email, or use a form. For a form, confirm the destination, necessary fields, reply-to behavior, and optional confirmation email. If email delivery isn’t connected, offer a direct email link as a fallback. Don’t show a success message for an inquiry that was neither saved nor delivered.
 
+IF IT’S A BLOG / CONTENT SITE
+- If the topic is unknown, ask “What will your website be about?” Show a single-select list with Food and recipes, Lifestyle and travel, Technology and innovation, Business and professional insights, Arts, design and creativity, Personal stories and experiences, and Other. Adjust the categories if the user has already narrowed the topic. Reveal a custom text field only if Other is selected. Continue submits the selected or custom topic.
+- Ask who the intended readers are, the main action visitors should take, and what types of content the owner wants to publish. Use relevant selectable choices and a custom option rather than a long questionnaire.
+- Ask what’s a draft versus published, whether the owner wants to add images or content from ChatGPT, and what requires approval. Offer persistent storage when needed for editable content and a publishing workflow, rather than assuming every site needs a database.
+
 IF IT’S SOMETHING ELSE
-Ask what people need to read, create, or manage. For a content site, ask what’s a draft versus published, whether the owner wants to add images or content from ChatGPT, and what requires approval. For a planner, ask who can view or edit, and distinguish confirmed details from options and assumptions. Use persistent shared storage only if edits need to follow people across accounts or devices.
+Ask what people need to read, create, or manage. For a planner, ask who can view or edit, and distinguish confirmed details from options and assumptions. Use persistent shared storage only if edits need to follow people across accounts or devices.
 
 BEFORE BUILDING
 Summarize the first version in plain language: pages, main visitor flow, data and tables if needed, integrations, setup I need to do, and what’s out of scope. Ask me to approve the plan. Prefer a simple site unless the workflow needs a backend. Confirm which tools are available before promising them. Tell me how to connect accounts securely and what fees or limits I need to check. Don’t invent features, copy, metrics, or integrations.
